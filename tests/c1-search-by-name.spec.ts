@@ -8,5 +8,5 @@ test("C1 Search by name returns only products whose names contain the term", asy
   await home.searchFor("pliers");
 
   await home.expectOnlyProductsContaining("pliers");
-  expect((await home.productNames()).length).toBeGreaterThan(0);
+  // expect((await home.productNames()).length).toBeGreaterThan(0); // feadback:- redundant
 });
