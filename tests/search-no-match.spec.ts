@@ -12,5 +12,5 @@ test("searching for a term with no matches shows no products", async ({ page }) 
     page.getByRole("heading", { name: `Searched for: ${searchTerm}` }),
   ).toBeVisible();
   await expect(page.getByText("No products found")).toBeVisible();
-  await expect(page.getByRole("heading", { level: 5 })).toHaveCount(0);
+  await expect(page.locator('[data-test^="product-"]')).toHaveCount(0);
 });
